@@ -104,7 +104,7 @@ lib/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mun33b-exe/chatzilla.git
+   git clone https://github.com/Rayan-974/chatzilla.git
    cd chatzilla
    ```
 
@@ -186,13 +186,10 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 🙋 Author
 
-**Muhammad Muneeb Ur Rehman**  
+**Rayan Ahmer**  
 Mobile App Developer | Flutter Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-ur-rehman)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mun33b-exe)
-
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rayan-974)
 ---
 
 ⭐ **Star this repository if you found it helpful!**
-

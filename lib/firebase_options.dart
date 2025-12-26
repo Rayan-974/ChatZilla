@@ -41,46 +41,47 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBKe1Ha9MZXPfByhArqC_zo6nNhneiKTAk',
-    appId: '1:121382459364:web:112acc29aae1f0874959f1',
-    messagingSenderId: '121382459364',
-    projectId: 'chatzilla-2eb30',
-    authDomain: 'chatzilla-2eb30.firebaseapp.com',
-    storageBucket: 'chatzilla-2eb30.firebasestorage.app',
+    apiKey: 'AIzaSyC376Qs7CphuEdirzI0wBVdYRv6mRfZSe8',
+    appId: '1:532671599696:web:9560bc8c96eeb961942d55',
+    messagingSenderId: '532671599696',
+    projectId: 'chatzilla-67fa3',
+    authDomain: 'chatzilla-67fa3.firebaseapp.com',
+    storageBucket: 'chatzilla-67fa3.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCjS5E5yqch7qzhxciPBnFiPkATknY6AbU',
-    appId: '1:121382459364:android:3de68d54455131504959f1',
-    messagingSenderId: '121382459364',
-    projectId: 'chatzilla-2eb30',
-    storageBucket: 'chatzilla-2eb30.firebasestorage.app',
+    apiKey: 'AIzaSyBczXpjtQwRVww7-GtWKPxMeP2_df2uhc0',
+    appId: '1:532671599696:android:4f5ec7eeedb3d3db942d55',
+    messagingSenderId: '532671599696',
+    projectId: 'chatzilla-67fa3',
+    storageBucket: 'chatzilla-67fa3.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA5BaCPOCQwzkJkPh4K05kFuI1XPEhJSpw',
-    appId: '1:121382459364:ios:26f341bad17f11974959f1',
-    messagingSenderId: '121382459364',
-    projectId: 'chatzilla-2eb30',
-    storageBucket: 'chatzilla-2eb30.firebasestorage.app',
+    apiKey: 'AIzaSyBKeQ_tKL3YsYXXrfKqx5rZbILw_LxuVhw',
+    appId: '1:532671599696:ios:4f3cdf3a9c8567e9942d55',
+    messagingSenderId: '532671599696',
+    projectId: 'chatzilla-67fa3',
+    storageBucket: 'chatzilla-67fa3.firebasestorage.app',
     iosBundleId: 'com.example.chatzilla',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyA5BaCPOCQwzkJkPh4K05kFuI1XPEhJSpw',
-    appId: '1:121382459364:ios:26f341bad17f11974959f1',
-    messagingSenderId: '121382459364',
-    projectId: 'chatzilla-2eb30',
-    storageBucket: 'chatzilla-2eb30.firebasestorage.app',
+    apiKey: 'AIzaSyBKeQ_tKL3YsYXXrfKqx5rZbILw_LxuVhw',
+    appId: '1:532671599696:ios:4f3cdf3a9c8567e9942d55',
+    messagingSenderId: '532671599696',
+    projectId: 'chatzilla-67fa3',
+    storageBucket: 'chatzilla-67fa3.firebasestorage.app',
     iosBundleId: 'com.example.chatzilla',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBKe1Ha9MZXPfByhArqC_zo6nNhneiKTAk',
-    appId: '1:121382459364:web:fac2a8822d4498894959f1',
-    messagingSenderId: '121382459364',
-    projectId: 'chatzilla-2eb30',
-    authDomain: 'chatzilla-2eb30.firebaseapp.com',
-    storageBucket: 'chatzilla-2eb30.firebasestorage.app',
+    apiKey: 'AIzaSyC376Qs7CphuEdirzI0wBVdYRv6mRfZSe8',
+    appId: '1:532671599696:web:add2231ec829d2fc942d55',
+    messagingSenderId: '532671599696',
+    projectId: 'chatzilla-67fa3',
+    authDomain: 'chatzilla-67fa3.firebaseapp.com',
+    storageBucket: 'chatzilla-67fa3.firebasestorage.app',
   );
+
 }

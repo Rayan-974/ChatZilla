@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "121382459364",
-    "project_id": "chatzilla-2eb30",
-    "storage_bucket": "chatzilla-2eb30.firebasestorage.app"
+    "project_number": "532671599696",
+    "project_id": "chatzilla-67fa3",
+    "storage_bucket": "chatzilla-67fa3.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:121382459364:android:3de68d54455131504959f1",
+        "mobilesdk_app_id": "1:532671599696:android:4f5ec7eeedb3d3db942d55",
         "android_client_info": {
           "package_name": "com.example.chatzilla"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCjS5E5yqch7qzhxciPBnFiPkATknY6AbU"
+          "current_key": "AIzaSyBczXpjtQwRVww7-GtWKPxMeP2_df2uhc0"
         }
       ],
       "services": {
